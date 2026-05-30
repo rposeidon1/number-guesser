@@ -1,3 +1,5 @@
+# Number Guesser Game by Ashfall
+
 score = 0
 secret_number = 7
 guess = int(input('Enter your number: '))
